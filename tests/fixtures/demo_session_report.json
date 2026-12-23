@@ -1,0 +1,170 @@
+{
+ "duration_s": 600,
+ "zone_coverage_pct": 94.8,
+ "verdict": "MIXED / BALANCED (the player moves between net and baseline)",
+ "positional_attack_pct": 48.3,
+ "time_pct": {
+  "ATTACK": 41.7,
+  "DEFEND": 45.5,
+  "TRANSITION": 12.8
+ },
+ "row_pct": {
+  "NET": 19.0,
+  "FWD": 29.5,
+  "BACK": 51.5
+ },
+ "avg_distance_from_net_m": 5.21,
+ "net_approaches": 13,
+ "retreats": 12,
+ "switches_per_min": 2.5,
+ "longest_attack_s": 27,
+ "longest_defend_s": 41,
+ "left_side_pct": 40.1,
+ "middle_lanes_pct": 63.1,
+ "top_zones": [
+  [
+   "B3",
+   21.3
+  ],
+  [
+   "B2",
+   17.4
+  ],
+  [
+   "F3",
+   9.8
+  ]
+ ],
+ "phases": [
+  {
+   "from_s": 0,
+   "to_s": 30,
+   "attack_pct": 17,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 30,
+   "to_s": 60,
+   "attack_pct": 100,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 60,
+   "to_s": 90,
+   "attack_pct": 7,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 90,
+   "to_s": 120,
+   "attack_pct": 17,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 120,
+   "to_s": 150,
+   "attack_pct": 27,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 150,
+   "to_s": 180,
+   "attack_pct": 0,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 180,
+   "to_s": 210,
+   "attack_pct": 86,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 210,
+   "to_s": 240,
+   "attack_pct": 70,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 240,
+   "to_s": 270,
+   "attack_pct": 100,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 270,
+   "to_s": 300,
+   "attack_pct": 76,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 300,
+   "to_s": 330,
+   "attack_pct": 42,
+   "label": "MIXED phase"
+  },
+  {
+   "from_s": 330,
+   "to_s": 360,
+   "attack_pct": 82,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 360,
+   "to_s": 390,
+   "attack_pct": 47,
+   "label": "MIXED phase"
+  },
+  {
+   "from_s": 390,
+   "to_s": 420,
+   "attack_pct": 56,
+   "label": "MIXED phase"
+  },
+  {
+   "from_s": 420,
+   "to_s": 450,
+   "attack_pct": 100,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 450,
+   "to_s": 480,
+   "attack_pct": 67,
+   "label": "ATTACKING phase"
+  },
+  {
+   "from_s": 480,
+   "to_s": 510,
+   "attack_pct": 12,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 510,
+   "to_s": 540,
+   "attack_pct": 0,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 540,
+   "to_s": 570,
+   "attack_pct": 0,
+   "label": "DEFENDING phase"
+  },
+  {
+   "from_s": 570,
+   "to_s": 600,
+   "attack_pct": 63,
+   "label": "ATTACKING phase"
+  }
+ ],
+ "bar": "DDDDD~AAAAAA~DDDDDDDD~DD~ADDDDDDDDDDD~AAAAA~D~AAAAAAAAAA~~AA~DDDAAAAA~~AAAADDDAA~DD~AAAAAAAAD~AAADDDDDDDDDDDDDDDDDDAA~DA",
+ "team": {
+  "seconds_with_both_players": 548,
+  "DEFEND formation (both back)": 27.7,
+  "SPLIT formation (one up, one back)": 49.1,
+  "ATTACK formation (both at the net)": 23.2,
+  "longest_split_s": 30,
+  "split_periods": 21
+ },
+ "team_verdict": "SPLIT"
+}
