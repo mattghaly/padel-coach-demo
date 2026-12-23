@@ -1,7 +1,8 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { pyRound } from "../lib/python";
-import { demoReports, demoSessions } from "../lib/sessions";
+import { WEEKS } from "../lib/measures";
+import { demoSessions } from "../lib/sessions";
 import { analyse, parseSession, type Report, type Session } from "../lib/tactics";
 
 const json = (p: string) => JSON.parse(readFileSync(p, "utf8"));
@@ -29,7 +30,7 @@ describe("the five weekly sessions", () => {
     expect(invented).toBe(true);
   });
   it("shows more time in the front half every week", () => {
-    const front = demoReports.map((d) => d.report.positional_attack_pct);
+    const front = WEEKS.map((d) => d.report.positional_attack_pct);
     expect(front).toEqual([...front].sort((a, b) => a - b));
   });
 });

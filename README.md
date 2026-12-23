@@ -4,14 +4,27 @@ A demo web app: an AI (artificial intelligence) padel coach that works from cour
 
 **All sessions in this app are invented demo data. No real player was measured.**
 
-## What is here so far (Phase 1: data and rules)
+- Put it online: [docs/DEPLOY.md](docs/DEPLOY.md)
+- What to click and say: [docs/DEMO_SCRIPT.md](docs/DEMO_SCRIPT.md)
 
-- `data/` - five invented weekly sessions of one "Demo Player". `zone` is the player, `zone2` the partner.
-- `lib/tactics.ts` - the rules that turn a session into a report (a TypeScript version of the Python program `tactics.py`).
-- `reference/` - a copy of the Python rules, and the script that made the data and the expected results.
-- `tests/` - checks that both versions give the same numbers.
+## Where things are
 
-## Run the checks
+| Folder or file | What it is |
+|---|---|
+| `app/`, `components/` | the pages and charts |
+| `lib/tactics.ts` | the rules that turn a session into a report (same results as the Python program `tactics.py`) |
+| `lib/coach.ts` | the rules that find what stands out and choose suggestions |
+| `lib/library.ts` | the checked advice library and its sources |
+| `lib/number-check.ts` | rejects chat answers with numbers that are not in the reports |
+| `lib/prompt.ts` | the rules the chat model must follow |
+| `data/` | the five invented sessions and the prepared explanations |
+| `reference/` | a copy of the Python rules, and the script that made the data |
+| `tests/` | the automatic checks |
+
+## Run it
 
     npm install
     npm test
+    npm run dev
+
+Owner:

@@ -1,0 +1,44 @@
+{
+ "week1": {
+  "headline": "You were in the front half (within 5 m of the net, the attacking position) for 32.5% of the time, so by position this was a defending session. You went to the net 10 times and moved back 10 times (a retreat), and your longest stay was 32 s in front and 49 s at the back.",
+  "map": "The darker a zone, the more time you spent there: most of it was in B2 (23.9%) and B4 (22.8%), both in the back half, the defending position. B1 came third with 11.5%, so your most used zones were all at the back.",
+  "depth": "This shows how far from the net you stood: 17.0% right at the net, 17.0% in the forward zone behind it (where players often volley, which means hitting the ball before it bounces) and 66.1% in the back half. Your average distance from the net was 5.8 m.",
+  "side": "This looks at the court from side to side: you spent 55.8% of the time on the left of the map. You were in the middle lanes (the central strips, away from the side walls) for 45.9% of the time.",
+  "time": "Your time is split by where you stood: attacking (settled in the front half) 27.6%, defending (settled in the back half) 62.4%, and transition (just after changing halves) 10.1%. The label says where you were, not whether you were really attacking the ball."
+ },
+ "week2": {
+  "headline": "You were in the front half (within 5 m of the net, the attacking position) for 40.7% of the time, which counts as a mixed session. You went to the net 10 times and moved back 11 times (a retreat), and your longest stay was 27 s in front and 37 s at the back.",
+  "map": "The darker a zone, the more time you spent there: B3, in the back half (the defending position), stands out with 27.4%. B2 (14.3%) and B4 (11.0%) follow, and they are at the back too.",
+  "depth": "This shows how far from the net you stood: 15.9% right at the net, 25.7% in the forward zone behind it (where players often volley, which means hitting the ball before it bounces) and 58.5% in the back half. Your average distance from the net was 5.55 m.",
+  "side": "This looks at the court from side to side: you spent 45.4% of the time on the left of the map, so the two sides were quite even. You were in the middle lanes (the central strips, away from the side walls) for 63.9% of the time.",
+  "time": "Your time is split by where you stood: attacking (settled in the front half) 35.4%, defending (settled in the back half) 53.6%, and transition (just after changing halves) 11.0%. The label says where you were, not whether you were really attacking the ball."
+ },
+ "week3": {
+  "headline": "You were in the front half (within 5 m of the net, the attacking position) for 48.3% of the time, which counts as a mixed session. You went to the net 13 times and moved back 12 times (a retreat), and your longest stay was 27 s in front and 41 s at the back.",
+  "map": "The darker a zone, the more time you spent there: B3 (21.3%) and B2 (17.4%) lead, both in the middle of the back half, the defending position. F3 follows with 9.8%, and it is in the front half.",
+  "depth": "This shows how far from the net you stood: 19.0% right at the net, 29.5% in the forward zone behind it (where players often volley, which means hitting the ball before it bounces) and 51.5% in the back half. Your average distance from the net was 5.21 m.",
+  "side": "This looks at the court from side to side: you spent 40.1% of the time on the left of the map, so more of it was on the right. You were in the middle lanes (the central strips, away from the side walls) for 63.1% of the time.",
+  "time": "Your time is split by where you stood: attacking (settled in the front half) 41.7%, defending (settled in the back half) 45.5%, and transition (just after changing halves) 12.8%. The label says where you were, not whether you were really attacking the ball."
+ },
+ "week4": {
+  "headline": "You were in the front half (within 5 m of the net, the attacking position) for 57.2% of the time, which still counts as a mixed session. You went to the net 12 times and moved back 13 times (a retreat), and your longest stay was 41 s in front and 24 s at the back.",
+  "map": "The darker a zone, the more time you spent there, and this week your time was well spread out: B1 has 12.6%, F4 has 11.2% and B2 has 11.0%. F4 is in the front half (the attacking position), while B1 and B2 are at the back.",
+  "depth": "This shows how far from the net you stood: 21.7% right at the net, 36.0% in the forward zone behind it (where players often volley, which means hitting the ball before it bounces) and 42.3% in the back half. Your average distance from the net was 4.79 m.",
+  "side": "This looks at the court from side to side: you spent 50.0% of the time on the left of the map, so the sides were even. You were in the middle lanes (the central strips, away from the side walls) for 49.3% of the time.",
+  "time": "Your time is split by where you stood: attacking (settled in the front half) 50.9%, defending (settled in the back half) 36.4%, and transition (just after changing halves) 12.8%. The label says where you were, not whether you were really attacking the ball."
+ },
+ "week5": {
+  "headline": "You were in the front half (within 5 m of the net, the attacking position) for 63.4% of the time, so by position this was an attacking session. You went to the net 12 times and moved back 12 times (a retreat), and your longest stay was 38 s in front and 44 s at the back.",
+  "map": "The darker a zone, the more time you spent there: F4, in the front half (the attacking position) by the side wall, leads with 19.5%. B3 (14.8%) and B4 (12.0%) follow, both in the back half.",
+  "depth": "This shows how far from the net you stood: 22.3% right at the net, 40.4% in the forward zone behind it (where players often volley, which means hitting the ball before it bounces) and 37.3% in the back half. Your average distance from the net was 4.59 m.",
+  "side": "This looks at the court from side to side: you spent 40.2% of the time on the left of the map, so more of it was on the right. You were in the middle lanes (the central strips, away from the side walls) for 47.6% of the time.",
+  "time": "Your time is split by where you stood: attacking (settled in the front half) 57.3%, defending (settled in the back half) 30.4%, and transition (just after changing halves) 12.3%. The label says where you were, not whether you were really attacking the ball."
+ },
+ "progress": {
+  "front": "The share of time in the front half (within 5 m of the net, the attacking position) rises every week, from 32.5% to 63.4%. More time in front is a change in position; it does not prove better play.",
+  "moves": "A net approach is a move from the back half to the front half, and a retreat is the opposite. Week 3 had the most approaches (13), while the other weeks had 10 or 12.",
+  "stays": "These are the longest unbroken stays in each half. At the back it fell to 24 s in week 4 but rose again to 44 s in week 5, so this measure did not improve steadily.",
+  "distance": "This is your average distance from the net, so a lower line means you stood closer. It went from 5.8 m in week 1 to 4.59 m in week 5.",
+  "labels": "Attacking and defending are named by position only, and transition is the short time just after changing halves. Defending time fell from 62.4% to 30.4%, while transition stayed between 10.1% and 12.8%."
+ }
+}
