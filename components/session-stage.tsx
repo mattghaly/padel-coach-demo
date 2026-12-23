@@ -54,6 +54,8 @@ export function SessionStage({ week }: { week: Week }) {
       last = s;
       const f = frames[s];
       const height = (z: Zone) => String(Math.max(0.012, Math.min(1, f.shares[ZONE_IDS.indexOf(z)] / TOP)));
+      // While a player walks to another zone, stay above both zones so the feet never sink into the higher one.
+      const stand = (who: "zone" | "partner") => String(Math.max(...frames.slice(Math.max(0, s - 8), s + 1).map((x) => Number(height(x[who] ?? f.zone)))));
       f.shares.forEach((v, i) => {
         const css = blocks[i].style;
         css.setProperty("--h", height(ZONE_IDS[i]));
@@ -66,11 +68,11 @@ export function SessionStage({ week }: { week: Week }) {
       const together = f.partner === f.zone ? 5 : 0; // stand side by side when both are in one zone
       meX(a.x * 10 - 50 - together);
       meY(50 - a.y * 10);
-      me.style.setProperty("--h", height(f.zone));
+      me.style.setProperty("--h", stand("zone"));
       if (b) {
         mateX(b.x * 10 - 50 + together);
         mateY(50 - b.y * 10);
-        mate.style.setProperty("--h", height(f.partner!));
+        mate.style.setProperty("--h", stand("partner"));
       }
       time.textContent = clock(s);
       front.textContent = `${f.front.toFixed(1)}%`;
