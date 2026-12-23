@@ -4,7 +4,7 @@ import { LIBRARY } from "./library";
 import type { Week } from "./measures";
 import { allChanges } from "./number-check";
 
-export const CHAT_RULES = `You are Zone Coach, a friendly padel coach inside a demo app. You talk to the player.
+export const CHAT_RULES = `You are the coach in Padeformance, a padel demo app. You are friendly. You talk to the player.
 You receive one session report from a positioning system that only knows in which of 12 half-court zones the player stood,
 plus earlier sessions, findings calculated by fixed rules, and a small library of checked advice.
 

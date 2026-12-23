@@ -5,10 +5,10 @@ import type { ChatResult } from "./chat";
 import { LIBRARY } from "./library";
 import { WEEKS } from "./measures";
 
-export type SavedMessage = { role: "user" | "assistant"; content: string; status?: ChatResult["status"] };
+export type SavedMessage = { role: "user" | "assistant"; content: string; status?: ChatResult["status"] | "prepared" };
 export type Memory = { weekId: string; focus: { item: string; weekId: string }[]; chats: Record<string, SavedMessage[]> };
 
-const KEY = "zone-coach-v1";
+const KEY = "padeformance-v1";
 const START: Memory = { weekId: WEEKS[WEEKS.length - 1].id, focus: [], chats: {} };
 let memory: Memory | null = null;
 const listeners = new Set<() => void>();

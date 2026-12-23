@@ -4,6 +4,9 @@ import { answer, type Ask, readRequest } from "../lib/chat";
 import { findings, suggestions } from "../lib/coach";
 import { LIBRARY, SOURCES } from "../lib/library";
 import { WEEKS } from "../lib/measures";
+import { PREPARED } from "../lib/prepared";
+import { buildReplay, ZONE_IDS } from "../lib/replay";
+import { demoSessions } from "../lib/sessions";
 import { wrongNumbers } from "../lib/number-check";
 
 const upTo = (n: number) => WEEKS.slice(0, n);
@@ -28,6 +31,24 @@ describe("prepared texts", () => {
   });
   it.each(Object.entries(progress))("progress %s uses only numbers from the history", (_p, text) => {
     expect(wrongNumbers(text, WEEKS)).toEqual([]);
+  });
+});
+
+describe("prepared chat answers", () => {
+  it.each(WEEKS.flatMap((w, i) => PREPARED.map((p) => [w.id, p.question, p.answer(upTo(i + 1)), i + 1] as const)))("%s: %s", (_id, _q, text, n) => {
+    expect(wrongNumbers(text, upTo(n))).toEqual([]);
+    expect(text).not.toMatch(/undefined|NaN|null/);
+    for (const [, id] of text.matchAll(/\[\[(.+?)\]\]/g)) expect(LIBRARY.some((i) => i.id === id)).toBe(true);
+  });
+});
+
+describe("replay", () => {
+  it.each(WEEKS)("$id ends with exactly the numbers of the report", (w) => {
+    const frames = buildReplay(demoSessions.find((s) => s.id === w.id)!);
+    const end = frames[frames.length - 1];
+    expect(frames).toHaveLength(w.report.duration_s + 1);
+    expect(end.front).toBe(w.report.positional_attack_pct);
+    expect(end.shares).toEqual(ZONE_IDS.map((z) => w.zones[z]));
   });
 });
 

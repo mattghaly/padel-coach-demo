@@ -1,6 +1,6 @@
-# Put Zone Coach online with Vercel
+# Put Padeformance online with Vercel
 
-Vercel is the service that runs the website. The app works without a key; only the chat needs one.
+Vercel is the service that runs the website. It is free, and no key is needed: the chat shows prepared answers. The live coach runs in the Claude copy of the app, which uses the Claude account of the person who opens it.
 
 ## Part 1: put the app online
 
@@ -11,7 +11,7 @@ Vercel is the service that runs the website. The app works without a key; only t
 4. Leave all settings as they are. Vercel recognises Next.js (the framework of the app) by itself.
 5. Press **Deploy**. When it is ready, open the link that Vercel shows.
 
-## Part 2: switch the chat on (when you have a key)
+## Part 2 (optional, paid): live chat on the website too
 
 An API key is a private code that lets the app use the Claude model. It is paid separately from a Claude subscription.
 
@@ -30,7 +30,7 @@ An API key is a private code that lets the app use the Claude model. It is paid 
 | What you see | What to do |
 |---|---|
 | "Deployment was blocked", with words about the commit author | Do step 1 of Part 1 again. After any later change by Claude, make a small change yourself. You can also make the repository public. |
-| "The chat is not switched on yet" | The name must be exactly `ANTHROPIC_API_KEY`. Then redeploy. |
+| The chat still says "Prepared answers" after you added a key | The name must be exactly `ANTHROPIC_API_KEY`. Then redeploy. |
 | "The API key was not accepted" | Copy the key again, without spaces. Then redeploy. |
 | "The AI service refused the request" | Check your credit. |
 
@@ -45,4 +45,4 @@ After that, this works without internet. Open http://localhost:3000 in the brows
 
     npm start
 
-The chat needs internet. Everything else does not.
+The live chat needs internet and a key. The prepared answers and everything else do not.
