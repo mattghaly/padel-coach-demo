@@ -166,7 +166,7 @@ export function SessionStage({ week }: { week: Week }) {
                       style={{ left: `${x0 * 10 + 0.4}%`, top: `${100 - y1 * 10 + 0.4}%`, width: `${(x1 - x0) * 10 - 0.8}%`, height: `${(y1 - y0) * 10 - 0.8}%`, "--c": RAMP[step(v)], "--ink": step(v) >= 7 ? "#fff" : "#0b1f52" } as React.CSSProperties}
                       onMouseEnter={() => setPicked(z)} onFocus={() => setPicked(z)} onClick={() => setPicked(z)}>
                       <i className="f front" /><i className="f left" /><i className="f right" />
-                      <span className="f top"><b className="share">{v.toFixed(1)}%</b><small>{z}</small></span>
+                      <span className="cap"><b className="share">{v.toFixed(1)}%</b><small>{z}</small></span>
                     </button>
                   );
                 })}

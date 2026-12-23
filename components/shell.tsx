@@ -9,7 +9,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     <>
       <a className="skip" href="#main">Skip to content</a>
       <p className="notice">{INVENTED_NOTICE}</p>
-      <header className="top">
+      <header className="site-head">
         <Link href="/" className="brand">Padeformance</Link>
         <Nav />
       </header>
